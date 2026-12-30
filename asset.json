@@ -1,0 +1,84 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.5.1/asset.schema.json",
+  "schema": 1,
+  "name": "short-hair",
+  "title": "Short hair",
+  "description": "A head of short hair for Blender, strand by strand. Its length, volume, hairline and comb direction can be changed, and it fits any head shape.",
+  "version": "1.0.0",
+  "type": "model",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/short-hair",
+  "tags": ["character", "hair", "haircut", "hairstyle", "head", "human", "scalp"],
+  "thumbnail": "images/thumbnail.jpg",
+  "blender": {"tested": "5.3"},
+  "interface": {
+    "offers": [
+      {
+        "name": "Short hair",
+        "kind": "node_group",
+        "file": "Short hair.blend",
+        "settings": [
+          {"name": "Body", "type": "object", "description": "The Human body to sit on"},
+          {
+            "name": "Detail",
+            "type": "choice",
+            "default": "Hero",
+            "choices": ["Hero", "Standard", "Background"],
+            "description": "Hero for close-ups, Standard for a few metres away, Background for filling a scene"
+          },
+          {
+            "name": "Hairs",
+            "type": "number",
+            "default": 180.0,
+            "min": 0.0,
+            "max": 300.0,
+            "description": "For each square centimetre at Hero. Real heads have about 150 to 250"
+          },
+          {"name": "Length on top", "type": "number", "unit": "m", "default": 0.045, "min": 0.003, "max": 0.09},
+          {"name": "Length at the sides", "type": "number", "unit": "m", "default": 0.018, "min": 0.002, "max": 0.05},
+          {
+            "name": "Volume",
+            "type": "number",
+            "unit": "factor",
+            "default": 1.0,
+            "min": 0.0,
+            "max": 2.0,
+            "description": "How far it stands off the head"
+          },
+          {
+            "name": "Comb direction",
+            "type": "number",
+            "unit": "rad",
+            "default": 0.9,
+            "min": -3.14159,
+            "max": 3.14159,
+            "description": "On top. 0 is forwards, positive is towards the left of the person"
+          },
+          {
+            "name": "Hairline",
+            "type": "number",
+            "unit": "m",
+            "default": 0.0,
+            "min": -0.012,
+            "max": 0.03,
+            "description": "Moves the front up"
+          },
+          {
+            "name": "Temples",
+            "type": "number",
+            "unit": "m",
+            "default": 0.0,
+            "min": 0.0,
+            "max": 0.04,
+            "description": "How far the hair has gone back at the temples"
+          },
+          {"name": "Clumping", "type": "number", "unit": "factor", "default": 0.65, "min": 0.0, "max": 1.0},
+          {"name": "Messy", "type": "number", "unit": "factor", "default": 0.55, "min": 0.0, "max": 2.0},
+          {"name": "Hair width", "type": "number", "unit": "m", "default": 7e-05, "min": 2e-05, "max": 0.0002},
+          {"name": "Seed", "type": "integer", "default": 1, "min": 0, "max": 1000}
+        ],
+        "slots": ["Hair"]
+      }
+    ]
+  }
+}
