@@ -1,10 +1,10 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.5.1/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.7.1/asset.schema.json",
   "schema": 1,
   "name": "short-hair",
   "title": "Short hair",
   "description": "A head of short hair for Blender, strand by strand. Its length, volume, hairline and comb direction can be changed, and it fits any head shape.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "model",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/short-hair",

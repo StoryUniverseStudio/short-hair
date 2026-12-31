@@ -8,7 +8,7 @@ A head of short hair for Blender, strand by strand. Its length, volume, hairline
 
 | File | What it is |
 |---|---|
-| `Short hair.blend` | The node group `Short hair`. **This is the master** |
+| `Short hair.blend` | The node group `Short hair` |
 | `asset.json` | The version, every setting with its limits, and what it needs |
 
 ## Use it from Python
@@ -47,4 +47,4 @@ put(obj, group, Body=body, Length_on_top=0.06, Comb_direction=3.1)
 
 ## Change it
 
-Edit the node group in the Blender file. Keep setting, attribute and material names the same, because [Human head](https://github.com/StoryUniverseStudio/human-head) depends on them. Then follow the shared guide.
+The script is `short-hair/make.py` in [Asset authoring](https://github.com/StoryUniverseStudio/asset-authoring), and `human/README.md` there says what it needs. Change it there, make the Blender file again with its `build.py`, then follow the shared guide. Keep setting, attribute and material names the same, because [Human head](https://github.com/StoryUniverseStudio/human-head) depends on them.
